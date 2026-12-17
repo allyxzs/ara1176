@@ -1,0 +1,44 @@
+{
+  "requests": [
+    {
+      "context": "work",
+      "need": "sensory",
+      "intensity": 9
+    },
+    {
+      "context": "work",
+      "need": "communication",
+      "intensity": 7
+    },
+    {
+      "context": "work",
+      "need": "focus",
+      "intensity": 6
+    },
+    {
+      "context": "school",
+      "need": "routine",
+      "intensity": 8
+    },
+    {
+      "context": "school",
+      "need": "focus",
+      "intensity": 7
+    },
+    {
+      "context": "home",
+      "need": "sensory",
+      "intensity": 6
+    },
+    {
+      "context": "home",
+      "need": "routine",
+      "intensity": 5
+    },
+    {
+      "context": "school",
+      "need": "communication",
+      "intensity": 6
+    }
+  ]
+}
